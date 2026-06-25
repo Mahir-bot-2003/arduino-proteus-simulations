@@ -1,0 +1,42 @@
+class Box {
+    double length;
+    double width;
+    double height;
+
+    
+    Box() {
+        length = width = height = 1;
+        System.out.println("Default constructor called.");
+    }
+
+        Box(double side) {
+        length = width = height = side;
+        System.out.println("One-parameter constructor called.");
+    }
+
+    
+    Box(double l, double w, double h) {
+        length = l;
+        width = w;
+        height = h;
+        System.out.println("Three-parameter constructor called.");
+    }
+
+        double getVolume() {
+        return length * width * height;
+    }
+}
+
+public class ConstructorOverloadingDemo {
+    public static void main(String[] args) {
+        
+        Box box1 = new Box();                
+        Box box2 = new Box(5);               
+        Box box3 = new Box(2, 3, 4);         
+
+        
+        System.out.println("Volume of box1: " + box1.getVolume());
+        System.out.println("Volume of box2: " + box2.getVolume());
+        System.out.println("Volume of box3: " + box3.getVolume());
+    }
+}

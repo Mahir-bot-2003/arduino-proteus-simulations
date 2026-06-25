@@ -1,0 +1,33 @@
+
+interface Animal {
+    void eat();   
+    void sleep(); 
+}
+
+
+class Dog implements Animal {
+    
+    public void eat() {
+        System.out.println("Dog eats bones");
+    }
+
+    public void sleep() {
+        System.out.println("Dog sleeps in kennel");
+    }
+
+    
+    void bark() {
+        System.out.println("Dog barks");
+    }
+}
+
+
+public class InterfaceDemo {
+    public static void main(String[] args) {
+        Dog myDog = new Dog();
+
+        myDog.eat();   
+        myDog.sleep(); 
+        myDog.bark();  
+    }
+}

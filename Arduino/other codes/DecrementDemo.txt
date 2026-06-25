@@ -1,0 +1,18 @@
+class DecrementDemo {
+    public static void main(String args[]) {
+        int num = 5;
+
+        int prefixResult = --num;
+
+        System.out.println("After prefix decrement (--num):");
+        System.out.println("num = " + num);
+        System.out.println("prefixResult = " + prefixResult);
+
+        int n = 5;
+        int postfixResult = n--;
+
+        System.out.println("\nAfter postfix decrement (n--):");
+        System.out.println("n = " + n);
+        System.out.println("postfixResult = " + postfixResult);
+    }
+}

@@ -1,0 +1,15 @@
+class AveragePercentage {
+    public static void main(String[] args) {
+        double[] percentages = {85.5, 90.2, 88.7, 98.7, 80.0, 87.8, 55.8, 90.8, 87.0, 81.8};
+        double totalPercentage = 0;
+
+        int numberofStudents = percentages.length;
+        for (int i = 0; i < percentages.length; i++) {
+            totalPercentage += percentages[i];
+        }
+
+        double averagePercentage = totalPercentage / numberofStudents;
+
+        System.out.println("Average percentage of 10 students: " + averagePercentage + "%");
+    }
+}

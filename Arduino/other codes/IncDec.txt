@@ -1,0 +1,17 @@
+class Incdec {
+    public static void main(String args[]) {
+        int a = 1;
+        int b = 2;
+        int c;
+        int d;
+        
+        c = ++b;   // Pre-increment b, then assign to c
+        d = a++;   // Assign a to d, then post-increment a
+        c++;       // Increment c by 1
+        
+        System.out.println("a=" + a);
+        System.out.println("b=" + b);
+        System.out.println("c=" + c);
+        System.out.println("d=" + d);
+    }
+}

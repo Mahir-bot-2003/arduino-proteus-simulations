@@ -1,0 +1,20 @@
+class BoolTest {
+    public static void main(String[] args) {
+        boolean b = false;
+        boolean isTrue = true;
+
+        System.out.println("Value of b: " + b);
+        System.out.println("Value of isTrue: " + isTrue);
+        String message1 = "this is executed";
+        String message2 = "this is not executed";
+
+        System.out.println("Message 1: " + message1);
+        System.out.println("Message 2: " + message2);
+
+        if (isTrue) {
+            System.out.println("isTrue is indeed true!");
+        } else {
+            System.out.println("isTrue is false!");
+        }
+    }
+}

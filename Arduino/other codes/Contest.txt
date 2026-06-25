@@ -1,0 +1,26 @@
+import java.util.*;
+
+class Contest {
+    public static void main(String[] args) {
+        System.out.println("Enter choice:");
+        Scanner input = new Scanner(System.in);
+        int choice = input.nextInt();
+
+        switch (choice) {
+            case 1:
+                System.out.println("Premium, Chef");
+                break;
+            case 2:
+                System.out.println("Excellent Chef");
+                break;
+            case 3:
+                System.out.println("Achievers Club Chef");
+                break;
+            case 4:
+                System.out.println("Achievers Classic Chef");
+                break;
+            default:
+                System.out.println("Invalid choice");
+        }
+    }
+}

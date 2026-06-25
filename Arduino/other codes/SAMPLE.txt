@@ -1,0 +1,12 @@
+
+class SAMPLE {
+    public static void main(String[] args) {
+        System.out.println("hello this is Bhanu Meena\n" +
+                           "roll no=10\n" +
+                           "branch=computer science & engineering\n" +
+                           "year=nd\n" +
+                           "code executed");
+
+        System.out.println("this is my cv\tcurrently I am pursuing B.Tech");
+    }
+}
